@@ -311,8 +311,8 @@ aside ul {
 @media (max-width: 390px) {
     .header_text {
         font-size: 17px;
-        margin-top: 157px;    /* Поднимаем заголовок на центр стены под новую высоту шапки */
-        padding-left: 45px;   /* Сдвинет текст на 15 пикселей вправо */
+        margin-top: 159px;    /* Поднимаем заголовок на центр стены под новую высоту шапки */
+        padding-left: 37px;   /* Сдвинет текст на 15 пикселей вправо */
     }
 
     .characters-menu {
@@ -324,7 +324,7 @@ aside ul {
     }
 
     footer {
-        background-color: rgb(0, 255, 149);
+        background-color: rgb(255, 0, 13);
         font-size: 18px;
     }
 }
