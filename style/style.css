@@ -235,7 +235,7 @@ aside ul {
     .header_text {
         font-size: 19px;
         margin-top: 164px; /* Поднимаем заголовок на центр стены под новую высоту шапки */
-        padding-left: 45px; /* Сдвинет текст на 15 пикселей вправо */
+        padding-left: 50px; /* Сдвинет текст на 15 пикселей вправо */
     }
 
     main {
@@ -244,7 +244,7 @@ aside ul {
     }
 
     footer {
-        background-color: white;
+        background-color: rgb(19, 223, 172);
         font-size: 18px;
     }
 }
@@ -324,7 +324,7 @@ aside ul {
     }
 
     footer {
-        background-color: white;
+        background-color: rgb(19, 223, 172);
         font-size: 18px;
     }
 }
