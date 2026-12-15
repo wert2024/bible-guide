@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Библейский путеводитель</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+
+
+<body>
+    <header>
+        <div class="header_text">
+            Библейский путеводитель
+        </div>
+    </header>
+
+
+    <main>
+        <div class="article_main">
+            <a href="#" id="charactersLink" >Библейские персонажи</a>         
+        </div>
+        <div class="article_main">
+            <a href="./jesus-desert.html">Искушения Иисуса в пустыне</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Тайна надписи на стене» скоро появится!'); return false;">Тайна надписи на стене (скоро)</a>
+        </div> 
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Ночь во рву со львами» скоро появится!'); return false;">Ночь во рву со львами (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Пророчество о женской руке» скоро появится!'); return false;">Пророчество о женской руке (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Огненный поединок на горе Кармил» скоро появится!'); return false;">Огненный поединок на горе Кармил (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="joash.html">Дворцовый переворот и шесть лет в тайнике</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Ночь в пещере у ног врага» скоро появится!'); return false;">Ночь в пещере у ног врага (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Кораблекрушение у острова Мальта» скоро появится!'); return false;">Кораблекрушение у острова Мальта (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Цепи, упавшие в темноте» скоро появится!'); return false;">Цепи, упавшие в темноте (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Три дня во чреве огромной рыбы» скоро появится!'); return false;">Три дня во чреве огромной рыбы (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Падение стен Иерихона» скоро появится!'); return false;">Падение стен Иерихона (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Помните о жене Лота» скоро появится!'); return false;">Помните о жене Лота (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="./temple.html">Храм, видевший спасение и предательство</a>
+        </div>
+        <div class="article_main">
+            <a href="#" onclick="alert('Статья «Колесница в пустыне и загадка свитка» скоро появится!'); return false;">Колесница в пустыне и загадка свитка (скоро)</a>
+        </div>
+
+
+        <!-- 4. Глубокие разделы в конце -->
+        <div class="article_main">
+            <a href="parables-luke.html">Притчи Иисуса (Евангелие от Луки)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" data-menu="apostles" onclick="alert('Истории об учениках и апостолах Иисуса скоро появятся!'); return false;">Апостолы (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" data-menu="women-prophets" onclick="alert('Истории о женщинах-пророчицах Библии скоро появятся!'); return false;">Женщины-пророчицы (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="#" data-menu="prophets" onclick="alert('Раздел о пророках Библии скоро появится!'); return false;">Пророки Библии (скоро)</a>
+        </div>
+        <br>
+    </main>
+
+
+    <aside>
+        <!-- Блок выбора персонажей (изначально скрыт атрибутом hidden) -->
+        <div id="charactersMenu" class="characters-menu" >
+            <h3>Выберите персонажа:</h3>
+            <ul>
+                <li><a href="./samson.html">- Судья Самсон</a></li>
+                <li><a href="cyrus.html">- Персидский царь Кир</a></li>
+                <li><a href="nebuchadnezzar.html">- Царь Навуходоносор «покоритель Иерусалима»</a></li>
+                <li><a href="#" onclick="alert('Статья о царе Давиде скоро появится!'); return false;">- Царь Давид (скоро)</a></li>
+                <li><a href="#" onclick="alert('Статья о царе Соломоне скоро появится!'); return false;">- Царь Соломон (скоро)</a></li>
+                <li><a href="#" onclick="alert('Статья об Иове скоро появится!'); return false;">- Праведный Иов (скоро)</a></li>
+                <li><a href="king-joash.html">- Царь Иоас «спасённый младенец»</a></li>
+                <li><a href="#" onclick="alert('Статья о царице Аталии скоро появится!'); return false;">- <span class="hide-mobile">Царица</span> Аталия «жестокая правительница» (скоро)</a></li>
+                <li><a href="#" onclick="alert('Статья о первосвященнике Иодае скоро появится!'); return false;">- <span class="hide-mobile">Первосвященник</span> Иодай «спаситель наследника» (скоро)</a></li>
+                <li><a href="jehosheba.html">- <span class="hide-mobile">Царевна</span> Иехоше́ва «спасительница царского рода»</a></li>
+                <li><a href="#" onclick="alert('Статья о царе Ахаве скоро появится!'); return false;">- Царь Ахав «противник пророка Илии» (скоро)</a></li>
+                <li><a href="#" onclick="alert('Статья об Иезавели скоро появится!'); return false;">- <span class="hide-mobile">Царица</span> Иезавель «коварная правительница» (скоро)</a></li>
+                <li><a href="#" onclick="alert('Статья о царе Иехонии скоро появится!'); return false;">- <span class="hide-mobile">Царь</span> Иехо́ния «освобождённый из темницы» (скоро)</a></li>
+                <li><a href="zedekiah.html">- <span class="hide-mobile">Царь</span> Седе́кия «последний царь Иудеи»</a></li>
+                <li><a href="#" onclick="alert('Статья о евангелисте Луке скоро появится!'); return false;">- <span class="hide-mobile">Евангелист</span> Лука «верный врач и историк» (скоро)</a></li>
+            </ul>
+        </div>    
+    </aside>
+
+        
+    <footer>
+        <p class="footer-note">Этот справочник по Библии (представляет собой личные учебные заметки) и не является официальным сайтом Свидетелей&nbsp;Иеговы. <br>
+        Для удобства читателей все библейские ссылки ведут прямо на официальный сайт <a href="https://jw.org" target="_blank" rel="noopener noreferrer">JW.ORG</a></p>
+    </footer>
+
+<script src="script.js"></script> 
+</body>
+</html>
