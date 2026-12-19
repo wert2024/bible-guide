@@ -10,6 +10,7 @@
     }
 }
 
+
 /* 2. Планшет горизонтально (1024px) */
 @media (max-width: 1100px) {
     body {
@@ -17,6 +18,7 @@
         padding: 0 45px;
     }
 }
+
 
 /* 3. Телефон горизонтально (850px) */
 @media (max-width: 860px) {
@@ -28,7 +30,21 @@
      ul {
         padding-left: 20px;
     }
+
+/*Ссылки в конце страницы в столбец и без знака плюс*/
+    .dossier a {
+        display: table;
+    }
+
+    .dossier br {
+        display: none;
+    }
+
+    .plus {
+        display: none;
+    }
 }
+
 
 /* 4. Планшет вертикально (768px) */
 @media (max-width: 780px) {
@@ -42,6 +58,7 @@
     }
 }
 
+
 /* 5. Большие смартфоны вертикально (414px) */
 @media (max-width: 500px) {
     body {
@@ -54,6 +71,7 @@
     }
 }
 
+
 /* 6. Телефон вертикально (360px, Samsung M14) */
 @media (max-width: 390px) {
     body {
@@ -63,17 +81,5 @@
 
       ul {
         padding-left: 0;
-    }
-
-    .dossier a {
-        display: table;
-    }
-
-     .dossier br {
-        display: none;
-    }
-
-      .plus {
-        display: none;
     }
 }
