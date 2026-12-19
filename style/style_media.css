@@ -6,14 +6,14 @@
         width: 100%;
         max-width: 1000px;
         box-sizing: border-box;
-        font-size: 19px;
+        font-size: 21px;
     }
 }
 
 /* 2. Планшет горизонтально (1024px) */
 @media (max-width: 1100px) {
     body {
-        font-size: 19px;
+        font-size: 21px;
         padding: 0 45px;
     }
 }
@@ -21,7 +21,7 @@
 /* 3. Телефон горизонтально (850px) */
 @media (max-width: 860px) {
     body {
-        font-size: 18px;
+        font-size: 21px;
         padding: 0 30px;
     }
 
@@ -33,7 +33,7 @@
 /* 4. Планшет вертикально (768px) */
 @media (max-width: 780px) {
     body {
-        font-size: 18px;
+        font-size: 19px;
         padding: 0 30px;
     }
 
