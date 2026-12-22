@@ -31,9 +31,14 @@
         padding: 0 30px;
     }
 
+    table {
+        font-size: 0.85em;
+    }
+
      ul {
         padding-left: 20px;
     }
+
 
 /*Ссылки в конце страницы в столбец и без знака плюс*/
     .dossier a {
@@ -81,6 +86,10 @@
     body {
         font-size: 18px;
         padding: 0 20px;
+    }
+
+    table {
+        font-size: 0.95em;
     }
 
       ul {
