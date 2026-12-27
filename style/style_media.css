@@ -21,6 +21,19 @@
         font-size: 21px;
         padding: 0 45px;
     }
+
+    /*Ссылки в конце страницы в столбец и без знака плюс*/
+    .dossier a {
+        display: table;
+    }
+
+    .dossier br {
+        display: none;
+    }
+
+    .plus {
+        display: none;
+    }
 }
 
 
@@ -37,20 +50,6 @@
 
      ul {
         padding-left: 20px;
-    }
-
-
-/*Ссылки в конце страницы в столбец и без знака плюс*/
-    .dossier a {
-        display: table;
-    }
-
-    .dossier br {
-        display: none;
-    }
-
-    .plus {
-        display: none;
     }
 }
 
