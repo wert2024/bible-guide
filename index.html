@@ -18,7 +18,7 @@
 
     <main>
         <div class="article_main">
-            <a href="#" id="charactersLink" >Библейские персонажи</a>         
+            <a href="#" id="element_open_menu" >Библейские персонажи</a>         
         </div>
         <div class="article_main">
             <a href="./jesus-desert.html">Искушения Иисуса в пустыне</a>
@@ -46,6 +46,9 @@
         </div>
         <div class="article_main">
             <a href="#" onclick="alert('Статья «Ответ, который уже был в руках» скоро появится!'); return false;">Ответ, который уже был в руках (скоро)</a>
+        </div>
+        <div class="article_main">
+            <a href="babylon-the-great.html">Боги древнего Вавилона</a>
         </div>
         <div class="article_main">
             <a href="#" onclick="alert('Статья «Огненный поединок на горе Кармил» скоро появится!'); return false;">Огненный поединок на горе Кармил (скоро)</a>
@@ -87,7 +90,7 @@
             <a href="#" data-menu="women-prophets" onclick="alert('Истории о женщинах-пророчицах Библии скоро появятся!'); return false;">Женщины-пророчицы (скоро)</a>
         </div>
         <div class="article_main">
-            <a href="#" data-menu="prophets" onclick="alert('Раздел о пророках Библии скоро появится!'); return false;">Пророки Библии (скоро)</a>
+            <a id="element_open_menu_2" href="#" data-menu="prophets">Пророки Библии</a>
         </div>
         <br>
     </main>
@@ -95,7 +98,7 @@
 
     <aside>
         <!-- Блок выбора персонажей (изначально скрыт атрибутом hidden) -->
-        <div id="charactersMenu" class="characters-menu" >
+        <div id="aside_Menu" class="characters-menu" hidden>
             <h3>Выберите персонажа:</h3>
             <ul> 
                 <li><a href="nebuchadnezzar.html">- <span class="hide-mobile">Царь</span> Навуходоносор «покоритель Иерусалима»</a></li>
@@ -110,6 +113,7 @@
                 <li><a href="david.html">- <span class="hide-mobile">Царь</span> Дави́д «правитель, сохранивший верность Богу»</a></li>
                 <li><a href="ammonites.html">- <span class="hide-mobile">Народ</span> Аммонитя́не «восточные соседи из рода Ло́та»</a></li>
                 <li><a href="#" onclick="alert('Статья о царе Соломоне скоро появится!'); return false;">- Царь Соломон (скоро)</a></li>
+                <li><a href="#" onclick="alert('Статья о расколе Израиля (Ровоа́ме и Иеровоа́ме) скоро появится!'); return false;">- Раскол Израиля: <span class="hide-mobile">царь</span> Ровоа́м и <span class="hide-mobile">царь</span> Иеровоа́м (скоро)</a></li>
                 <li><a href="#" onclick="alert('Статья о пророчице Дево́ре скоро появится!'); return false;">- <span class="hide-mobile">Пророчица</span> Дево́ра «судья и смелый голос Иеговы» (скоро)</a></li> 
                 <li><a href="./samson.html">- Судья Самсон</a></li>
                 <li><a href="#" onclick="alert('Статья об Иове скоро появится!'); return false;">- Праведный Иов (скоро)</a></li>
@@ -124,7 +128,7 @@
                 <li><a href="#" onclick="alert('Статья о проповеднике Фили́ппе скоро появится!'); return false;">- <span class="hide-mobile">Проповедник</span> Фили́пп «один из семи, кто открыл путь благой вести» (скоро)</a></li>
                 
                 
-                <li><a href="samuel.html">- <span class="hide-mobile">Пророк</span> (Перенести статью) --- Самуил «верный с детства»</a></li>
+                <li><a href="samuel.html">- <span class="hide-mobile">Пророк</span> Самуил «верный с детства»</a></li>
     
                 <li><a href="#" onclick="alert('Статья о народе хананеев скоро появится!'); return false;">- <span class="hide-mobile">Народ</span> Ханане́и «коренные жители Обетованной земли» (скоро)</a></li>
                 <li><a href="#" onclick="alert('Статья о самаритянах скоро появится!'); return false;">- <span class="hide-mobile">Народ</span> Самаритя́не «соседи иудеев со смешанным происхождением» (скоро)</a></li>
@@ -133,10 +137,25 @@
                 <li><a href="#" onclick="alert('Статья о моавитянах скоро появится!'); return false;">- <span class="hide-mobile">Народ</span> Моавитяне «восточные соседи с плоскогорий» (скоро)</a></li>
                 <li><a href="#" onclick="alert('Статья об эдомитянах скоро появится!'); return false;">- <span class="hide-mobile">Народ</span> Эдомитяне «потомки Исава и жители скал» (скоро)</a></li>
             </ul>
-        </div>    
+        </div>
+        
+        
+         <!-- Блок выбора пророков (изначально скрыт атрибутом hidden) -->
+        <div id="aside_Menu_2" class="characters-menu" hidden>
+            <h3>Выберите пророка:</h3>
+            <ul> 
+                <li><a href="samuel.html">- <span class="hide-mobile">Пророк</span> Самуил «верный с детства»</a></li>
+            </ul>
+        </div>   
     </aside>
 
+
+    
+    
         
+ 
+    
+
     <footer>
         <p class="footer-note">Этот справочник по Библии (представляет собой личные учебные заметки) и не является официальным сайтом Свидетелей&nbsp;Иеговы. <br>
         Для удобства читателей все библейские ссылки ведут прямо на официальный сайт <a href="https://jw.org" target="_blank" rel="noopener noreferrer">JW.ORG</a></p>
