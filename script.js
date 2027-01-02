@@ -16,12 +16,13 @@ element_open_menu.addEventListener('click', function(event) {
 
 
 
-// Функция плавной прокрутки наверх (работает при любых настройках системы)
+// Плавная прокрутка наверх без рывка в конце
 function smoothScrollToTop() {
     const c = document.documentElement.scrollTop || document.body.scrollTop;
     if (c > 0) {
         window.requestAnimationFrame(smoothScrollToTop);
-        window.scrollTo(0, c - c / 30); // Делим на 8: чем больше цифра (например, 12), тем медленнее прокрутка
+        const step = Math.max(c / 30, 1.5); // Не даёт шагу стать меньше 1.5px в самом конце
+        window.scrollTo(0, Math.max(c - step, 0));
     }
 }
 
